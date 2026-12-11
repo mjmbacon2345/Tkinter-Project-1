@@ -2,7 +2,7 @@ import tkinter as tk
 
 
 def GetNumbers():
-    #Reads both entry boxes; returns None if either isn't a number
+    #reads the entry boxes 
     try:
         a = float(txtNo1.get())
         b = float(txtNo2.get())
